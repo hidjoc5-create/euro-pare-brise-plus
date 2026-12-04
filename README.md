@@ -1,53 +1,40 @@
 # Euro Pare-Brise+ | Ressources vitrage automobile
 
-Ce dépôt regroupe des ressources, guides et informations utiles autour de la réparation de pare-brise, du remplacement de vitrage automobile, du calibrage ADAS et des démarches liées à l’assurance bris de glace.
+Ce dépôt documentaire propose des repères pour préparer une intervention sur un vitrage automobile et trouver des informations complémentaires. Il s’adresse aux automobilistes et aux gestionnaires de véhicules.
 
-## Objectif du projet
+Sélection documentaire préparée par **Chananee pour le compte d’Euro Pare-Brise+**.
 
-L’objectif est d’aider les automobilistes à mieux comprendre les services de vitrage automobile : réparation d’impact, changement de pare-brise, remplacement de vitre latérale, lunette arrière, toit panoramique et calibrage des systèmes d’aide à la conduite.
+## Préparer son échange avec l’atelier
 
-## Ressources disponibles
+Avant une intervention, voici les points à aborder avec le professionnel :
 
-- Réparation d’impact sur pare-brise
-- Remplacement de pare-brise
-- Calibrage ADAS après remplacement
-- Caméra pare-brise
-- Pare-brise chauffant
-- Toit panoramique automobile
-- Vitres latérales et lunettes arrière
-- Assurance bris de glace
-- Franchise pare-brise
-- Intervention à domicile
+1. Décrire le dommage et demander si une réparation ou un remplacement est adapté au vitrage concerné.
+2. Préciser le modèle du véhicule et signaler ses équipements, notamment une caméra derrière le pare-brise.
+3. Demander quelles opérations et quels contrôles sont prévus après le remplacement.
+4. Vérifier le devis, les documents remis et les recommandations à suivre après l’intervention.
 
-## Pourquoi le calibrage ADAS est important ?
+## Caméra derrière le pare-brise et calibrage ADAS
 
-Après un remplacement de pare-brise, certains véhicules équipés d’une caméra ou de capteurs d’aide à la conduite nécessitent un calibrage ADAS. Ce réglage permet de garantir le bon fonctionnement des systèmes comme l’aide au maintien de voie, le freinage automatique d’urgence, la lecture des panneaux ou le régulateur adaptatif.
+Sur les véhicules équipés d’une caméra derrière le pare-brise, le remplacement du vitrage peut nécessiter un calibrage conformément aux préconisations du constructeur. La procédure applicable dépend du véhicule et de ses équipements.
 
-## Services liés au vitrage automobile
+Bosch explique que les interventions impliquant les caméras et les autres capteurs peuvent modifier leurs repères et nécessiter une nouvelle calibration. Il convient donc de demander à l’atelier quelle procédure est prévue pour le modèle concerné.
 
-### Réparation d’impact
+Pour approfondir ce sujet, consultez le [guide d’Euro Pare-Brise+ sur le calibrage ADAS après un remplacement de pare-brise](https://europarebrise-plus.fr/calibrage-adas/).
 
-Une réparation peut être possible lorsque l’impact est limité, bien positionné et qu’il ne compromet pas la visibilité ou la solidité du vitrage.
+## Comprendre le devis et la prise en charge
 
-### Remplacement de pare-brise
+Demandez quelles prestations figurent au devis : vitrage, pose et, lorsque cela s’applique, calibrage et contrôles associés. Pour toute prise en charge au titre du bris de glace, faites confirmer les garanties, la franchise éventuelle et les conditions prévues par votre contrat.
 
-Le remplacement devient nécessaire lorsque la fissure est trop importante, lorsque l’impact se trouve dans une zone sensible ou lorsque le vitrage ne peut plus garantir la sécurité du conducteur.
+## Après l’intervention
 
-### Accompagnement assurance
+Conservez le devis, la facture et les éventuels comptes rendus remis par l’atelier. Prenez connaissance de ses recommandations et contactez-le si un voyant apparaît ou si une aide à la conduite présente un comportement inhabituel.
 
-Selon le contrat d’assurance, le bris de glace peut être pris en charge totalement ou partiellement. Il est important de vérifier la franchise, les garanties et les conditions de prise en charge.
+## Source technique
 
-## Pour qui ?
+- [Bosch Mobility Aftermarket — De l’art de maîtriser les ADAS](https://www.boschaftermarket.com/fr/fr/actualites/dernieres-actualites/de-lart-de-maitriser-les-adas/), section « Une calibration vraiment nécessaire ? ».
 
-Ce dépôt s’adresse aux :
+## À propos d’Euro Pare-Brise+
 
-- Automobilistes
-- Professionnels du vitrage automobile
-- Garages partenaires
-- Assureurs
-- Gestionnaires de flotte
-- Conducteurs souhaitant comprendre le coût d’un pare-brise
+Euro Pare-Brise+ est un réseau français spécialisé dans la réparation et le remplacement de vitrages automobiles. Retrouvez la présentation du réseau, ses services et les coordonnées de ses centres sur le [site officiel d’Euro Pare-Brise+](https://europarebrise-plus.fr/).
 
-## À propos
-
-Euro Pare-Brise+ accompagne les automobilistes dans leurs besoins de vitrage automobile : réparation, remplacement, calibrage ADAS et démarches liées à l’assurance.
+Ces informations générales ne remplacent pas l’examen du véhicule ni les instructions techniques du constructeur.
